@@ -30,5 +30,19 @@
       "title": "Planche 3",
       "figureUrl": "https://medmor.github.io/svt20-content/images/figures/level3/unit2/chapter2/Chapter2/page03.jpg"
     }
+  ],
+  "le-gnie-gntique": [
+    {
+      "title": "Planche 1",
+      "figureUrl": "https://medmor.github.io/svt20-content/images/figures/level3/unit2/chapter3/page01.jpg"
+    },
+    {
+      "title": "Planche 2",
+      "figureUrl": "https://medmor.github.io/svt20-content/images/figures/level3/unit2/chapter3/page02.jpg"
+    },
+    {
+      "title": "Planche 3",
+      "figureUrl": "https://medmor.github.io/svt20-content/images/figures/level3/unit2/chapter3/page03.jpg"
+    }
   ]
 }
