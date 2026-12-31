@@ -1,0 +1,227 @@
+{
+  "tc/unit-1/prparation-une-sortie-cologique": {
+    "title": "Préparation à une sortie écologique",
+    "unitName": "Unité 1",
+    "level": "tc"
+  },
+  "tc/unit-1/les-facteurs-daphiques-et-leurs-relations-avec-les-tres-vivants": {
+    "title": "Les facteurs édaphiques et leurs relations avec les êtres vivants",
+    "unitName": "Unité 1",
+    "level": "tc"
+  },
+  "tc/unit-1/les-facteurs-climatiques-et-leurs-influences-sur-la-rpartition-des-tres-vivants": {
+    "title": "Les facteurs climatiques et leurs influences sur la répartition des êtres vivants",
+    "unitName": "Unité 1",
+    "level": "tc"
+  },
+  "tc/unit-1/flux-de-la-matire-et-de-lnergie-dans-lcosystme": {
+    "title": "Flux de la matière et de l’énergie dans l’écosystème",
+    "unitName": "Unité 1",
+    "level": "tc"
+  },
+  "tc/unit-2/la-reproduction-sexue-chez-les-plantes-fleurs-angiosperme": {
+    "title": "La reproduction sexuée chez les plantes à fleurs : Angiosperme",
+    "unitName": "Unité 2",
+    "level": "tc"
+  },
+  "tc/unit-2/la-reproduction-sexue-chez-les-plates-fleurs-gymnosperme-": {
+    "title": "La reproduction sexuée chez les plates à fleurs : Gymnosperme ",
+    "unitName": "Unité 2",
+    "level": "tc"
+  },
+  "tc/unit-2/la-reproduction-sexue-chez-les-plantes-sans-fleurs-": {
+    "title": "La reproduction sexuée chez les plantes sans fleurs ",
+    "unitName": "Unité 2",
+    "level": "tc"
+  },
+  "tc/unit-2/les-cycles-de-vie-et-la-classification-des-plantes-": {
+    "title": "Les cycles de vie et la classification des plantes ",
+    "unitName": "Unité 2",
+    "level": "tc"
+  },
+  "tc/unit-1-lettres/exploitation-et-pollution-deau": {
+    "title": "Exploitation et pollution d'eau",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "tc"
+  },
+  "tc/unit-1-lettres/la-formation-des-rservoirs-deau": {
+    "title": "La formation des réservoirs d’eau",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "tc"
+  },
+  "tc/unit-1-lettres/eau-potable-et-cycle-deau": {
+    "title": "Eau potable et cycle d’eau",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "tc"
+  },
+  "1-bac/unit-1/ralisation-de-la-carte-palogographique-dune-rgion": {
+    "title": "Réalisation de la carte paléogéographique d’une région",
+    "unitName": "Unité 1",
+    "level": "1-bac"
+  },
+  "1-bac/unit-1/reconstitution-de-lhistoire-gologique-dune-rgion-sdimentaire": {
+    "title": "Reconstitution de l’histoire géologique d’une région sédimentaire",
+    "unitName": "Unité 1",
+    "level": "1-bac"
+  },
+  "1-bac/unit-1/importance-de-la-carte-gologique-dans-la-reconstitution-de-lhistoire-gologique": {
+    "title": "Importance de la carte géologique dans la reconstitution de l’histoire géologique",
+    "unitName": "Unité 1",
+    "level": "1-bac"
+  },
+  "1-bac/unit-2/absorption-de-leau-et-des-sels-minraux-par-les-plantes": {
+    "title": "Absorption de l’eau et des sels minéraux par les plantes",
+    "unitName": "Unité 2",
+    "level": "1-bac"
+  },
+  "1-bac/unit-2/les-changes-gazeux-chlorophylliens-et-la-production-de-la-matire-organique": {
+    "title": "Les échanges gazeux chlorophylliens et la production de la matière organique",
+    "unitName": "Unité 2",
+    "level": "1-bac"
+  },
+  "1-bac/unit-2/captation-de-lnergie-lumineuse-et-ractions-de-la-photosynthse": {
+    "title": "Captation de l’énergie lumineuse et réactions de la photosynthèse",
+    "unitName": "Unité 2",
+    "level": "1-bac"
+  },
+  "1-bac/unit-3/les-communications-hormonales-rgulation-de-la-glycmie": {
+    "title": "Les communications hormonales (Régulation de la glycémie)",
+    "unitName": "Unité 3",
+    "level": "1-bac"
+  },
+  "1-bac/unit-3/la-communication-nerveuse": {
+    "title": "La communication nerveuse",
+    "unitName": "Unité 3",
+    "level": "1-bac"
+  },
+  "1-bac/unit-4/rgulation-de-la-fonction-reproductrice-chez-lhomme": {
+    "title": "Régulation de la fonction reproductrice chez l’Homme",
+    "unitName": "Unité 4",
+    "level": "1-bac"
+  },
+  "1-bac/unit-1-lettres/fonction-reproductrice-chez-lhomme": {
+    "title": "Fonction reproductrice chez l'homme",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "1-bac"
+  },
+  "1-bac/unit-1-lettres/fonction-reproductrice-chez-la-femme-": {
+    "title": "Fonction reproductrice chez la femme ",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "1-bac"
+  },
+  "1-bac/unit-1-lettres/de-la-fcondation-la-naissance": {
+    "title": "De la fécondation à la naissance",
+    "unitName": "Unité 1 (Lettres)",
+    "level": "1-bac"
+  },
+  "1-bac/unit-2-lettres/les-rles-de-la-miose-et-de-la-fcondation-dans-la-diversit-gntique": {
+    "title": "Les rôles de la méiose et de la fécondation dans la diversité génétique",
+    "unitName": "Unité 2 (Lettres)",
+    "level": "1-bac"
+  },
+  "2-bac/unit-1/les-phnomnes-responsables-de-la-libration-de-lnergie-emmagasine-dans-la-matire-organique-au-niveau-de-la-cellule": {
+    "title": "Les phénomènes responsables de la libération de l’énergie emmagasinée dans la matière organique au niveau de la cellule",
+    "unitName": "Unité 1",
+    "level": "2-bac"
+  },
+  "2-bac/unit-1/rle-du-muscle-stri-squelettique-dans-la-conversion-de-lnergie": {
+    "title": "Rôle du muscle strié squelettique dans la conversion de l’énergie",
+    "unitName": "Unité 1",
+    "level": "2-bac"
+  },
+  "2-bac/unit-2/notion-de-linformation-gntique": {
+    "title": "Notion de l’information génétique",
+    "unitName": "Unité 2",
+    "level": "2-bac"
+  },
+  "2-bac/unit-2/expression-de-linformation-gntique": {
+    "title": "Expression de l’information génétique",
+    "unitName": "Unité 2",
+    "level": "2-bac"
+  },
+  "2-bac/unit-2/le-gnie-gntique": {
+    "title": "Le génie génétique",
+    "unitName": "Unité 2",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3/transmission-de-linformation-gntique-au-cours-de-la-reproduction-sexue": {
+    "title": "Transmission de l’information génétique au cours de la reproduction sexuée",
+    "unitName": "Unité 3",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3/les-lois-statistiques-de-la-transmission-des-caractres-hrditaires-chez-les-diplodes": {
+    "title": "Les lois statistiques de la transmission des caractères héréditaires chez les diploïdes",
+    "unitName": "Unité 3",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3/la-gntique-humaine": {
+    "title": "La génétique humaine",
+    "unitName": "Unité 3",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3-sp-/les-ordures-mnagres-issues-de-lutilisation-des-matires-organiques": {
+    "title": "Les ordures ménagères issues de l’utilisation des matières organiques",
+    "unitName": "Unité 3 (SP) ",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3-sp-/les-pollutions-issues-de-la-consommation-des-produits-nergtiques-et-de-lutilisation-de-la-matire-organique-et-inorganique-dans-lindustrie": {
+    "title": "Les pollutions issues de la consommation des produits énergétiques et de l’utilisation de la matière organique et inorganique dans l’industrie",
+    "unitName": "Unité 3 (SP) ",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3-sp-/les-matires-radioactives-et-lnergie-nuclaire": {
+    "title": "Les matières radioactives et l’énergie nucléaire",
+    "unitName": "Unité 3 (SP) ",
+    "level": "2-bac"
+  },
+  "2-bac/unit-3-sp-/contrle-de-la-qualit-des-milieux-naturels": {
+    "title": "Contrôle de la qualité des milieux naturels",
+    "unitName": "Unité 3 (SP) ",
+    "level": "2-bac"
+  },
+  "2-bac/unit-4/gntique-des-populations": {
+    "title": "Génétique des populations",
+    "unitName": "Unité 4",
+    "level": "2-bac"
+  },
+  "2-bac/unit-5/la-discrimination-entre-le-soi-et-le-non-soi": {
+    "title": "La discrimination entre le soi et le non soi",
+    "unitName": "Unité 5",
+    "level": "2-bac"
+  },
+  "2-bac/unit-5/la-rponse-immunitaire-non-spcifique": {
+    "title": "La réponse immunitaire non spécifique",
+    "unitName": "Unité 5",
+    "level": "2-bac"
+  },
+  "2-bac/unit-5/la-rponse-immunitaire-spcifique": {
+    "title": "La réponse immunitaire spécifique",
+    "unitName": "Unité 5",
+    "level": "2-bac"
+  },
+  "2-bac/unit-5/drglement-du-systme-immunitaire": {
+    "title": "Dérèglement du système immunitaire",
+    "unitName": "Unité 5",
+    "level": "2-bac"
+  },
+  "2-bac/unit-5/moyens-daide-du-systme-immunitaire": {
+    "title": "Moyens d’aide du système immunitaire",
+    "unitName": "Unité 5",
+    "level": "2-bac"
+  },
+  "2-bac/unit-6/la-formation-des-chanes-de-montagnes": {
+    "title": "La formation des chaînes de montagnes",
+    "unitName": "Unité 6",
+    "level": "2-bac"
+  },
+  "2-bac/unit-6/le-mtamorphisme-et-sa-relation-avec-la-tectonique-des-plaques": {
+    "title": "Le métamorphisme et sa relation avec la tectonique des plaques",
+    "unitName": "Unité 6",
+    "level": "2-bac"
+  },
+  "2-bac/unit-6/la-granitisation-et-sa-relation-avec-le-mtamorphisme": {
+    "title": "La granitisation et sa relation avec le métamorphisme",
+    "unitName": "Unité 6",
+    "level": "2-bac"
+  }
+}

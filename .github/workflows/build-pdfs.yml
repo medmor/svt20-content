@@ -1,0 +1,96 @@
+name: Build & Publish Chapter PDFs
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "chapters/**"
+      - "images/chapters/**"
+      - "images/figures/**"
+      - "scripts/build-pdfs.mjs"
+      - ".github/workflows/build-pdfs.yml"
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Force rebuild of all PDFs (ignore cached hashes)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pdfs
+  cancel-in-progress: false
+
+jobs:
+  build-and-release-pdfs:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      RELEASE_TAG: pdfs-latest
+
+    steps:
+      - name: Checkout svt20-content
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Verify Chrome & French fonts
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1; then
+            sudo apt-get update
+            sudo apt-get install -y chromium-browser fonts-dejavu-core
+          fi
+          which google-chrome || which chromium-browser
+
+      - name: Ensure rolling release exists
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" \
+              --title "SVT20 PDFs (Auto-generated)" \
+              --notes "Auto-generated, ad-free A4 PDFs for SVT20 courses, fiches pédagogiques, and figure planches. Updated incrementally on push."
+          fi
+
+      - name: Download previous manifest for incremental diff
+        run: |
+          mkdir -p .pdf-prev
+          gh release download "$RELEASE_TAG" -p "manifest.json" -D .pdf-prev || echo "No previous manifest found — performing initial full build."
+
+      - name: Build changed PDFs
+        run: |
+          ARGS="--out .pdf-build --manifest .pdf-prev/manifest.json --release-tag $RELEASE_TAG"
+          if [ "${{ inputs.force_rebuild }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          node scripts/build-pdfs.mjs $ARGS
+
+      - name: Upload changed PDFs and manifest to GitHub Release
+        run: |
+          if [ ! -s .pdf-build/changed-files.txt ] && [ -f .pdf-prev/manifest.json ]; then
+            echo "No PDFs changed — skipping upload."
+            exit 0
+          fi
+
+          # Upload newly generated PDFs in batches of 20
+          BATCH=()
+          while IFS= read -r file; do
+            [ -z "$file" ] && continue
+            BATCH+=(".pdf-build/$file")
+            if [ "${#BATCH[@]}" -ge 20 ]; then
+              gh release upload "$RELEASE_TAG" "${BATCH[@]}" --clobber
+              BATCH=()
+            fi
+          done < .pdf-build/changed-files.txt
+
+          if [ "${#BATCH[@]}" -gt 0 ]; then
+            gh release upload "$RELEASE_TAG" "${BATCH[@]}" --clobber
+          fi
+
+          # Upload manifest.json LAST so website only references assets already live
+          gh release upload "$RELEASE_TAG" ".pdf-build/manifest.json" --clobber

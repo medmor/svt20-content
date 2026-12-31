@@ -28,3 +28,4 @@ yarn-error.log*
 # Temporary files
 *.tmp
 .cache/
+.pdf-build/

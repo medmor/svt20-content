@@ -1,4 +1,6 @@
 {
   "type": "module",
-  "scripts": {}
+  "scripts": {
+    "build-pdfs": "node scripts/build-pdfs.mjs"
+  }
 }
